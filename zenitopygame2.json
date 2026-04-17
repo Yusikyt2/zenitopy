@@ -2,7 +2,6 @@
   "name": "My Game Collection",
   "downloads": [
     {
-      "id": "atomic-heart-insaneramzes",
       "title": "Atomic Heart (InsaneRamZes Portable)",
       "uris": [
         "magnet:?xt=urn:btih:2931A1D439CD355DDCBFC466FCC609CAFC665A72&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
@@ -11,7 +10,6 @@
       "fileSize": "119.97 GB"
     },
     {
-      "id": "gta-v-enhanced",
       "title": "Grand Theft Auto V Enhanced",
       "uris": [
         "magnet:?xt=urn:btih:B3635DF59709B420F9040E9FB432566227BC093F&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
@@ -20,14 +18,28 @@
       "fileSize": "95 GB"
     },
     {
-      "id": "they-killed-your-cat-portable",
-      "title": "They Killed Your Cat (Build 22130763) [Portable]",
+      "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl - Ultimate Edition",
       "uris": [
-        "magnet:?xt=urn:btih:487602782FAD3276B95EAE0A4478CBB6FFBFA97C&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20They%20Killed%20Your%20Cat%20%5BP%5D%20%5BRUS%20%2B%20ENG%20%2B%2010%20%2F%20ENG%5D%20(2026%2C%20FPS)%20(Build%2022130763)%20%5BPortable%5D"
+        "magnet:?xt=urn:btih:EBE331A49F8A9C5A1E44F982ECEC143DE790B2F8&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2024-11-20T00:00:00Z",
+      "fileSize": "165 GB"
+    },
+    {
+      "title": "Dying Light: The Beast",
+      "uris": [
+        "magnet:?xt=urn:btih:A202CEFA81636483CE2F2A5C451EC9EA7EB02D53&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet"
+      ],
+      "uploadDate": "2025-09-18T00:00:00Z",
+      "fileSize": "66 GB"
+    },
+    {
+      "title": "They Killed Your Cat",
+      "uris": [
+        "magnet:?xt=urn:btih:487602782FAD3276B95EAE0A4478CBB6FFBFA97C&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet"
       ],
       "uploadDate": "2026-02-25T00:00:00Z",
-      "fileSize": "4 GB",
-      "repacker": "Vekaria"
+      "fileSize": "4 GB"
     }
   ]
 }
